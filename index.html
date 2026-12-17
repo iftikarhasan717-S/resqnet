@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ResQNet — Live Demo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <div class="brand"><svg width="24" height="24" viewBox="0 0 26 26" fill="none"><circle cx="13" cy="13" r="11" stroke="currentColor" stroke-width="2"/><circle cx="13" cy="13" r="4" fill="#0B6E6E"/><path d="M13 2v5M13 19v5M2 13h5M19 13h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>ResQNet</div>
+    <div class="roles" id="roles">
+      <button class="rb" data-role="citizen">Citizen</button>
+      <button class="rb" data-role="coordinator">Coordinator</button>
+      <button class="rb" data-role="volunteer">Volunteer</button>
+      <button class="rb" data-role="map">Map</button>
+      <button class="rb" data-role="reports">Reports</button>
+    </div>
+    <span class="muted" id="who" style="font-size:13px"></span>
+  </div>
+</header>
+<div class="wrap" id="app"></div>
+<div class="toast" id="toast"></div>
+<script src="index.js"></script>
+<script src="renderer.js"></script>
+</body>
+</html>

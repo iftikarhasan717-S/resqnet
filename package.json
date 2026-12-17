@@ -1,0 +1,13 @@
+{
+  "name": "resqnet",
+  "version": "1.0.0",
+  "description": "ResQNet - disaster-relief coordination demo app",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^33.2.0"
+  }
+}
